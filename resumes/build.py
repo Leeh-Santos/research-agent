@@ -70,7 +70,9 @@ h2{color:#1f3a5f;font-size:11.5pt;border-bottom:1.6px solid #1f3a5f;margin:9px 0
 def ul(items): return "<ul>" + "".join(f"<li>{html.escape(i)}</li>" for i in items) + "</ul>"
 def job(t, m, items): return f"<h3>{t}</h3><div class=m>{html.escape(m)}</div>{ul(items)}"
 
-def build(name, v):
+def render(v, skills=None):
+    """Return resume HTML for variant dict v; `skills` overrides the skills list (used for JD tailoring)."""
+    skills_list = skills if skills is not None else v["skills"]
     prods = [("Brabo Markets - brabomarkets.com (Base Mainnet)", f"{C['fundme']} | {C['brb']} | {C['nft']}", MARKETS),
              ("Brabo Staking - brabostaking.com (Base Mainnet)", C["stake"], STAKING),
              ("Brabo Flip - brabomarkets.com (Base Mainnet)", C["flip"], FLIP)]
@@ -79,14 +81,15 @@ def build(name, v):
     b = "".join(f"<h4>{t}</h4>" + (f"<p class=v><b>Verified contracts:</b> {html.escape(c)}</p>" if c else "") + ul(i) for t, c, i in prods)
     brabo = f"<h3>{v['builder_title']}</h3><div class=m>Brabo Ecosystem | brabomarkets.com / brabostaking.com | Base Mainnet | 2024 - Present</div>" + ul(["Built solo, end to end: scoping, architecture, contracts, tests, deployment scripts and frontends for all three products, from first commit to mainnet."]) + b
     exp = ([job(*AUDIT), brabo] if v["audit_first"] else [brabo, job(*AUDIT)]) + [job(*FOUNDEVER)] + [job(*e) for e in EARLY]
-    skills = "".join(f"<p><b>{k}:</b> {html.escape(s)}</p>" for k, s in v["skills"])
+    skills = "".join(f"<p><b>{k}:</b> {html.escape(s)}</p>" for k, s in skills_list)
     doc = f"""<!DOCTYPE html><html><head><meta charset=utf-8><title>Leandro Santos - {v['title'].title()}</title><style>{CSS}</style></head><body>
 <h1>LEANDRO SANTOS</h1><div class=t>{v['title']}</div><div class=c>{html.escape(CONTACT)}</div>
 <h2>SUMMARY</h2><p>{html.escape(v['summary'])}</p><h2>TECHNICAL SKILLS</h2>{skills}<h2>EXPERIENCE</h2>{''.join(exp)}
 <h2>PROJECTS</h2><h3>PINGPONG TOURNAMENT - FULL-STACK WEB2/WEB3 SPA</h3><p>Single-page application for local tournament management with a hybrid Web2/Web3 architecture that securely writes and retrieves match data from any EVM-compatible chain. Containerised deployment with managed secrets.</p><p class=v><b>Stack:</b> Python, Django, PostgreSQL, Nginx, Docker Compose, HashiCorp Vault, Web3.py, Solidity</p>
 <h2>EDUCATION</h2><p>42 Lisbon - Software Engineering Common Core (RNCP Level 6 / Bachelor's equivalent) | 2025</p><p>Burnsville High School - Minnesota, USA | 2015</p>
 <h2>LANGUAGES</h2><p>Portuguese - native | English - C1 | Spanish - C1</p></body></html>"""
-    (OUT / f"Leandro-Santos-CV-{name}.html").write_text(doc)
+    return doc
 
-for n, v in VARIANTS.items(): build(n, v)
-print("built", list(VARIANTS))
+if __name__ == "__main__":
+    for n, v in VARIANTS.items(): (OUT / f"Leandro-Santos-CV-{n}.html").write_text(render(v))
+    print("built", list(VARIANTS))

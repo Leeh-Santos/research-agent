@@ -1,0 +1,11 @@
+Dear Injective Hiring Team,
+
+I'd like to be considered for a smart contract or engineering role at Injective. I built the React/Vite + wagmi/viem + TypeScript frontends for my contracts, covering wallet and chain handling, the full transaction lifecycle and human-readable revert messages.
+
+I've designed DeFi mechanisms from scratch: an 80/20 buyback/LP split that grows protocol-owned liquidity, and staking with time-weighted accrual and a segregated reward pool that isolates principal from reward solvency risk. For 8 years I've diagnosed production failures on Abbott's enterprise LibreView platform, from logs and error reports to root cause, and written technical reports that engineering acts on. I work in Portuguese (native), English (C1) and Spanish (C1).
+
+I'm based in Lisbon, Portugal (CET/WET) and work well in remote, async teams. I'd welcome the chance to talk about how I can contribute to Injective.
+
+Best regards,
+Leandro Santos
++351 939 441 496 | leandrotyr@gmail.com | github.com/Leeh-Santos

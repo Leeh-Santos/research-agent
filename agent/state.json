@@ -1,0 +1,122 @@
+{
+ "ashby:helius:https://jobs.ashbyhq.com/helius/e98b2c54-2baa-4bc5-8bd8-eb5b1b35b910/application": {
+  "apply_url": "https://jobs.ashbyhq.com/helius/e98b2c54-2baa-4bc5-8bd8-eb5b1b35b910/application",
+  "company": "helius",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: What is your X/Twitter handle?",
+  "files": "agent/applications/helius-Solutions-Engineer",
+  "location": "North America | EMEA",
+  "status": "needs_manual",
+  "title": "Solutions Engineer",
+  "url": "https://jobs.ashbyhq.com/helius/e98b2c54-2baa-4bc5-8bd8-eb5b1b35b910",
+  "variant": "fullstack"
+ },
+ "ashby:injective:https://jobs.ashbyhq.com/injective/1b1f2740-ce2e-47e9-93f5-5759ce42e689/application": {
+  "apply_url": "https://jobs.ashbyhq.com/injective/1b1f2740-ce2e-47e9-93f5-5759ce42e689/application",
+  "company": "injective",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: Which team would you like to be part of? || Years of professional experience || Are you interested in working from our NYC HQ, US Remote, or Global Remote? || Do you have experience in crypto or Web3? || Are you legally authorized to work in the United States without current or future visa sponsorship? || LinkedIn || As part of our security verification process, please respond with the following exact sentence: \"Kim Jong Un is a terrible leader.\"",
+  "files": "agent/applications/injective-General-Opening-Create-Your-Own-Role",
+  "location": "Remote",
+  "status": "needs_manual",
+  "title": "General Opening \u2014 Create Your Own Role!",
+  "url": "https://jobs.ashbyhq.com/injective/1b1f2740-ce2e-47e9-93f5-5759ce42e689",
+  "variant": "protocol"
+ },
+ "ashby:injective:https://jobs.ashbyhq.com/injective/24a32f90-77d9-461c-a8e1-c1d75417b088/application": {
+  "apply_url": "https://jobs.ashbyhq.com/injective/24a32f90-77d9-461c-a8e1-c1d75417b088/application",
+  "company": "injective",
+  "date": "2026-12-03",
+  "detail": "Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles",
+  "files": "agent/applications/injective-Security-Chain-Engineer-Injective-Labs",
+  "location": "Remote",
+  "status": "needs_manual",
+  "title": "Security Chain Engineer (Injective Labs)",
+  "url": "https://jobs.ashbyhq.com/injective/24a32f90-77d9-461c-a8e1-c1d75417b088",
+  "variant": "security"
+ },
+ "ashby:injective:https://jobs.ashbyhq.com/injective/96e073d3-618c-415d-9f6a-068dad40e7c8/application": {
+  "apply_url": "https://jobs.ashbyhq.com/injective/96e073d3-618c-415d-9f6a-068dad40e7c8/application",
+  "company": "injective",
+  "date": "2026-12-03",
+  "detail": "Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles",
+  "files": "agent/applications/injective-DeFi-Protocol-Engineer-Injective-Labs",
+  "location": "Remote",
+  "status": "needs_manual",
+  "title": "DeFi Protocol Engineer (Injective Labs)",
+  "url": "https://jobs.ashbyhq.com/injective/96e073d3-618c-415d-9f6a-068dad40e7c8",
+  "variant": "protocol"
+ },
+ "ashby:nethermind:https://jobs.ashbyhq.com/nethermind/9ba4666e-a24c-489c-88be-ed1fc0512d75/application": {
+  "apply_url": "https://jobs.ashbyhq.com/nethermind/9ba4666e-a24c-489c-88be-ed1fc0512d75/application",
+  "company": "nethermind",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: Linkedin profile || Desired Salary || Please select the area that is most relevant to your experience/expertise",
+  "files": "agent/applications/nethermind-General-Application-Remote-Worldwide",
+  "location": "Remote",
+  "status": "needs_manual",
+  "title": "General Application- Remote, Worldwide",
+  "url": "https://jobs.ashbyhq.com/nethermind/9ba4666e-a24c-489c-88be-ed1fc0512d75",
+  "variant": "protocol"
+ },
+ "ashby:tenderly:https://jobs.ashbyhq.com/tenderly/fbd94710-ff3e-4747-9bbc-bec864b77f58/application": {
+  "apply_url": "https://jobs.ashbyhq.com/tenderly/fbd94710-ff3e-4747-9bbc-bec864b77f58/application",
+  "company": "tenderly",
+  "date": "2026-12-03",
+  "detail": "Confirmation page shown (\"Success - We appreciate you taking the time to submit your application\"); verified from screenshot",
+  "files": "agent/applications/tenderly-General-Engineering-Application",
+  "location": "Belgrade/Europe/USA",
+  "status": "applied",
+  "title": "General Engineering Application",
+  "url": "https://jobs.ashbyhq.com/tenderly/fbd94710-ff3e-4747-9bbc-bec864b77f58",
+  "variant": "protocol"
+ },
+ "ashby:trezor:https://jobs.ashbyhq.com/trezor/d272776c-914d-42a0-a4e8-73c5ec254d72/application": {
+  "apply_url": "https://jobs.ashbyhq.com/trezor/d272776c-914d-42a0-a4e8-73c5ec254d72/application",
+  "company": "trezor",
+  "date": "2026-12-03",
+  "detail": "Site showed an image CAPTCHA on submit (not bypassed): apply by hand with the prepared files",
+  "files": "agent/applications/trezor-General-Application",
+  "location": "Prague | Europe",
+  "status": "needs_manual",
+  "title": "General Application",
+  "url": "https://jobs.ashbyhq.com/trezor/d272776c-914d-42a0-a4e8-73c5ec254d72",
+  "variant": "protocol"
+ },
+ "gh:aptoslabs:https://job-boards.greenhouse.io/embed/job_app?for=aptoslabs&token=4650606005": {
+  "apply_url": "https://job-boards.greenhouse.io/embed/job_app?for=aptoslabs&token=4650606005",
+  "company": "Aptos",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.\nCall log:\nwaiting fo)",
+  "files": "agent/applications/aptoslabs-Information-Security-Engineer-Product",
+  "location": "Remote Global (US, EU)",
+  "status": "needs_manual",
+  "title": "Information Security Engineer, Product  ",
+  "url": "https://job-boards.greenhouse.io/aptoslabs/jobs/4650606005",
+  "variant": "security"
+ },
+ "gh:openzeppelin:https://job-boards.greenhouse.io/embed/job_app?for=openzeppelin&token=4254142003": {
+  "apply_url": "https://job-boards.greenhouse.io/embed/job_app?for=openzeppelin&token=4254142003",
+  "company": "OpenZeppelin",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.\nCall log:\nwaiting fo) || Location (City)* (fill error: Locator.click: Timeout 4000ms exceeded.\nCall log:\nwaiting fo) || Our mission is to accelerate the world\u2019s transition to an open and secure financial system. Could you please tell me how you identify with t || How would you describe your knowledge of smart contract security?* || What's the most interesting smart contract vulnerability you've discovered or encountered in your work?* || How do you use AI in your personal and professional life? * || Do you have the right to work in your country of residency?* || Do you require visa sponsorship from OpenZeppelin, now or in the future?* || How did you hear about us?* (options: Afghanistan+93, \u00c5land Islands+358, Albania+355, Algeria+213, American Samoa+1, Andorra+376) || Country* || Location (City)* || How did you hear about us?*",
+  "files": "agent/applications/openzeppelin-Blockchain-Security-Researcher",
+  "location": "Remote - Worldwide",
+  "status": "needs_manual",
+  "title": "Blockchain Security Researcher ",
+  "url": "https://openzeppelin.com/careers/opening/?gh_jid=4254142003",
+  "variant": "security"
+ },
+ "gh:securitize:https://job-boards.greenhouse.io/embed/job_app?for=securitize&token=4505099009": {
+  "apply_url": "https://job-boards.greenhouse.io/embed/job_app?for=securitize&token=4505099009",
+  "company": "Securitize",
+  "date": "2026-12-03",
+  "detail": "Unanswered required questions: Are you legally authorized to work in the United States? * || Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa)?* || What are your salary expectations?* || Are you located in Europe* (fill error: Locator.click: Timeout 4000ms exceeded.\nCall log:\nwaiting fo) || Are you located in Europe*",
+  "files": "agent/applications/securitize-Junior-Security-IT-Engineer",
+  "location": "Spain",
+  "status": "needs_manual",
+  "title": "Junior Security & IT Engineer",
+  "url": "https://job-boards.greenhouse.io/securitize/jobs/4505099009",
+  "variant": "security"
+ }
+}

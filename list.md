@@ -31,7 +31,7 @@ Every role below was confirmed **open on 2026-12-02**, pulled live from the comp
 | 7 | Aave Labs | Protocol Security Researcher | London | 🟡 Stretch | security | aave-protocol-security-researcher.md | READY | https://jobs.eu.lever.co/aavelabs/7af8c122-bfcd-4c62-ab0b-ef9fdd8b8398 |
 | 8 | Aave Labs | Solutions Engineer | London | ✅ | fullstack | aave-solutions-engineer.md | READY | https://jobs.eu.lever.co/aavelabs/8d4c6dd8-6246-4c22-a0f3-968b0f46cb9f |
 | 9 | CertiK | Blockchain Security Expert, Security Audit Track | US / Remote (check EU eligibility) | 🟡 | security | certik-security-audit-track.md | READY | https://jobs.lever.co/certik/d3b215da-1367-4a98-9fcf-4a63249125da |
-| 10 | Tenderly | General Engineering Application | Belgrade / Europe | ✅ Open to all levels | fullstack | tenderly-general-engineering.md | READY | https://jobs.ashbyhq.com/tenderly/fbd94710-ff3e-4747-9bbc-bec864b77f58 |
+| 10 | Tenderly | General Engineering Application | Belgrade / Europe | ✅ Open to all levels | fullstack | tenderly-general-engineering.md | APPLIED (2026-12-03, by agent) | https://jobs.ashbyhq.com/tenderly/fbd94710-ff3e-4747-9bbc-bec864b77f58 |
 | 11 | Injective Labs | General Opening | Remote | ✅ Open to all levels | protocol | injective-general.md | READY | https://jobs.ashbyhq.com/injective/1b1f2740-ce2e-47e9-93f5-5759ce42e689 |
 | 12 | Morpho | Senior Protocol Engineer | Remote (Europe) / Paris | 🔴 Senior: long shot | protocol | morpho-protocol-engineer.md | READY | https://jobs.ashbyhq.com/morpho/4d0d5b42-caca-47cc-8131-12cccd5691a5 |
 

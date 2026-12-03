@@ -1,0 +1,11 @@
+Dear OpenZeppelin Hiring Team,
+
+I'm applying for the Blockchain Security Researcher  role. I compete in Cantina and Sherlock audit contests, reviewing production Solidity for access-control, accounting, oracle and reentrancy bugs, and I validate findings with Foundry proof-of-concept tests and severity-ranked reports.
+
+I built the React/Vite + wagmi/viem + TypeScript frontends for my contracts, covering wallet and chain handling, the full transaction lifecycle and human-readable revert messages. I designed, built and shipped three products live on Base Mainnet solo, end to end: a Uniswap V3 buyback and protocol-owned-liquidity engine, a time-weighted NFT-tiered staking contract, and a Chainlink VRF v2.5 peer-to-peer wager game. All contracts are verified on Basescan. I test with Foundry, including fuzz and invariant tests, and I have years of regression and UAT testing behind me.
+
+I'm based in Lisbon, Portugal (CET/WET) and work well in remote, async teams. I'd welcome the chance to talk about how I can contribute to OpenZeppelin.
+
+Best regards,
+Leandro Santos
++351 939 441 496 | leandrotyr@gmail.com | github.com/Leeh-Santos

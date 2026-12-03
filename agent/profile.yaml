@@ -1,0 +1,68 @@
+# Facts the agent may use when filling application forms.
+# RULE: the agent only answers a question if the answer comes from this file.
+# A required question with no match here means the job is SKIPPED and logged in needs-manual.md.
+# Add an answer below and the next run will apply.
+
+name: Leandro Santos
+first_name: Leandro
+last_name: Santos
+email: leandrotyr@gmail.com
+phone: "+351939441496"
+city: Lisbon
+country: Portugal
+location: Lisbon, Portugal
+github: https://github.com/Leeh-Santos
+website: https://brabomarkets.com
+linkedin: ""            # TODO: add your LinkedIn URL
+current_company: Brabo Ecosystem (Founder) / Foundever
+current_title: Smart Contract Developer
+
+# ---- Facts only YOU can confirm. Leave "" and the agent skips forms that require them. ----
+eu_work_authorized: ""        # "Yes" / "No"   (allowed to work in Portugal/EU without sponsorship?)
+us_work_authorized: ""        # "Yes" / "No"
+needs_sponsorship: ""         # "Yes" / "No"   (will you need visa sponsorship?)
+salary_expectation: ""        # e.g. "EUR 40,000 - 50,000 per year (negotiable)"
+notice_period: ""             # e.g. "2 weeks" / "Immediately"
+open_to_relocation: ""        # "Yes" / "No"
+willing_onsite_hybrid: ""     # "Yes" / "No"
+
+# ---- Extra regex -> answer rules (checked top to bottom, case-insensitive, against the question label) ----
+answers:
+  - match: "how did you (hear|find|learn)|where did you (hear|find)|referr?al source|source"
+    answer: "Company careers page"
+  - match: "who are you introducing|applying for yourself|are you applying (for|on behalf)"
+    answer: "Myself"
+  - match: "located in .*(\\beu\\b|europe|eu/uk)|based in (the )?(eu|europe)|reside in (the )?(eu|europe)"
+    answer: "Yes"
+  - match: "time ?zone"
+    answer: "CET / WET (Lisbon, UTC+0/+1)"
+  - match: "years of (professional )?experience.*(solidity|smart contract|web3|blockchain)"
+    answer: "2"
+  - match: "english.*(level|proficien|fluent)|fluent in english|speak english"
+    answer: "Yes"
+  - match: "pronoun"
+    answer: "Decline to self-identify"
+  # Voluntary demographic (EEO) questions: decline by default.
+  - match: "gender|race|ethnic|veteran|disabilit|sexual orientation|transgender|hispanic"
+    answer: "Decline to self-identify"
+
+twitter: ""             # optional: your X/Twitter handle
+
+# ---- Factual free-text answers (taken from your CV; edit freely) ----
+facts:
+  web3_experience: >-
+    Since 2024 I've designed, built and shipped the Brabo ecosystem solo on Base Mainnet: a Uniswap V3 buyback and
+    protocol-owned-liquidity engine with Chainlink price feeds, NFT-tiered staking with time-weighted rewards, and Brabo Flip,
+    a Chainlink VRF v2.5 peer-to-peer wager game. I also built the React/wagmi/viem frontends. In 2026 I started competing
+    in Cantina and Sherlock smart contract audit contests, validating findings with Foundry PoCs.
+  skills: >-
+    Solidity (Foundry, Hardhat, OpenZeppelin), DeFi mechanisms (Uniswap V3, Chainlink feeds/VRF, ERC-20/721/4626, staking),
+    smart contract security review (reentrancy, access control, oracle and accounting bugs, fuzz/invariant testing),
+    TypeScript/React with wagmi and viem, Python, Docker/PostgreSQL. Also 8 years of production debugging and technical reporting.
+  work_on: >-
+    Smart contract development and security: writing and reviewing Solidity, building tests and tooling that catch bugs
+    before mainnet, and the frontend/integration work that connects contracts to users.
+  proud_project: >-
+    Brabo Flip: a 1v1 on-chain wager game where each side is decided by its own Chainlink VRF request. Payouts settle in a
+    VRF callback built never to revert, with pull-payment fallbacks, timeout refunds and fee-on-transfer token rejection,
+    so every pot reconciles exactly. It's live and verified on Base Mainnet.

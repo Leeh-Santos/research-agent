@@ -1,0 +1,118 @@
+[2026-12-03 11:58:34] discover: 1134 open postings across 78 boards
+[2026-12-03 11:58:34] discover: 10 pass fit filters
+[2026-12-03 11:58:34] queue: 8 jobs (dry_run=True)
+[2026-12-03 11:59:16] FAILED       mystenlabs | Security Engineer  | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"5\"]")
+
+[2026-12-03 11:59:24] DRY_RUN      injective | DeFi Protocol Engineer (Injective Labs) | Filled 2 fields; ready to submit
+[2026-12-03 12:00:06] FAILED       category-labs | Research Intern, Summer 2027 | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"3\"]")
+
+[2026-12-03 12:00:47] FAILED       ledger | Products Analytics Engineer - Internship | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"3\"]")
+
+[2026-12-03 12:01:29] FAILED       payward | Software Engineer - Database - Bitnomial | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"1\"]")
+
+[2026-12-03 12:02:11] FAILED       uniswap | Application Security Engineer | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"3\"]")
+
+[2026-12-03 12:02:53] FAILED       matter-labs | Software Engineer, Node | TimeoutError: Locator.set_input_files: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("[data-ja=\"1\"]")
+
+[2026-12-03 12:03:02] DRY_RUN      Coinbase | International Expansion Operations Associate | Filled 0 fields; ready to submit
+[2026-12-03 12:03:04] done
+[2026-12-03 12:04:47] discover: 1134 open postings across 78 boards
+[2026-12-03 12:04:47] discover: 11 pass fit filters
+[2026-12-03 12:04:47] queue: 11 jobs (dry_run=True)
+[2026-12-03 12:05:02] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Full Legal Name || Linkedin profile || Desired Salary
+[2026-12-03 12:05:14] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Could not find a resume upload field
+[2026-12-03 12:05:23] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Could not find a resume upload field
+[2026-12-03 12:06:25] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Phone (fill error: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+waiting fo)
+[2026-12-03 12:06:32] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Could not find a resume upload field
+[2026-12-03 12:07:54] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Please indicate your current location (city, state/province, and country) where you will be working from in this role.* (fill err
+[2026-12-03 12:08:09] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: LinkedIn || Briefly describe what you would like to work on at Injective (2–3 sentences max) || Briefly describe your main skills
+[2026-12-03 12:08:23] DRY_RUN      tenderly | General Engineering Application | Filled 3 fields; ready to submit
+[2026-12-03 12:08:38] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: LinkedIn Profile/Website || What is your X/Twitter handle? || What is your web3 experience, if any?
+[2026-12-03 12:08:52] DRY_RUN      trezor | General Application | Filled 6 fields; ready to submit
+[2026-12-03 12:09:06] DRY_RUN      satoshilabs | General Application | Filled 6 fields; ready to submit
+[2026-12-03 12:09:08] done
+[2026-12-03 12:10:52] discover: 1134 open postings across 78 boards
+[2026-12-03 12:10:52] discover: 11 pass fit filters
+[2026-12-03 12:10:52] queue: 11 jobs (dry_run=True)
+[2026-12-03 12:11:09] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Linkedin profile || Desired Salary
+[2026-12-03 12:11:52] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: Phone (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Location (City)* (fill error: Locator.click: 
+[2026-12-03 12:12:01] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 12:12:42] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Phone (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo)
+[2026-12-03 12:12:51] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 12:13:53] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Please indicate your current location (city, state/province, and country) where you will be working from in this role.* (fill err
+[2026-12-03 12:14:08] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: LinkedIn || As part of our security verification process, please respond with the following exact sentence: "Kim Jong Un is a ter
+[2026-12-03 12:14:22] DRY_RUN      tenderly | General Engineering Application | Filled 3 fields; ready to submit
+[2026-12-03 12:14:37] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 12:14:51] DRY_RUN      trezor | General Application | Filled 6 fields; ready to submit
+[2026-12-03 12:15:05] DRY_RUN      satoshilabs | General Application | Filled 6 fields; ready to submit
+[2026-12-03 12:15:07] done
+[2026-12-03 12:16:49] discover: 1133 open postings across 78 boards
+[2026-12-03 12:16:49] discover: 11 pass fit filters
+[2026-12-03 12:16:49] queue: 11 jobs (dry_run=True)
+[2026-12-03 12:17:07] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Linkedin profile || Desired Salary
+[2026-12-03 12:17:55] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Location (City)* (fill error: Locator.clic
+[2026-12-03 12:18:05] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 12:18:48] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Country* || Security code
+[2026-12-03 12:18:57] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 12:20:02] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * || Will you now or in the future require sponsorship for employment vi
+[2026-12-03 12:20:18] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: LinkedIn || As part of our security verification process, please respond with the following exact sentence: "Kim Jong Un is a ter
+[2026-12-03 12:20:33] DRY_RUN      tenderly | General Engineering Application | Filled 3 fields; ready to submit
+[2026-12-03 12:20:50] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 12:21:03] DRY_RUN      trezor | General Application | Filled 8 fields; ready to submit
+[2026-12-03 12:21:18] DRY_RUN      satoshilabs | General Application | Filled 8 fields; ready to submit
+[2026-12-03 12:21:20] done
+[2026-12-03 12:22:15] discover: 1133 open postings across 78 boards
+[2026-12-03 12:22:15] discover: 11 pass fit filters
+[2026-12-03 12:22:15] queue: 5 jobs (dry_run=True)
+[2026-12-03 12:22:33] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Linkedin profile || Desired Salary || Please select the area that is most relevant to your experience/expertise
+[2026-12-03 12:22:48] DRY_RUN      tenderly | General Engineering Application | Filled 3 fields; ready to submit
+[2026-12-03 12:23:04] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 12:23:19] DRY_RUN      trezor | General Application | Filled 9 fields; ready to submit
+[2026-12-03 12:23:34] DRY_RUN      satoshilabs | General Application | Filled 9 fields; ready to submit
+[2026-12-03 12:23:36] done
+[2026-12-03 12:24:00] discover: 1129 open postings across 77 boards
+[2026-12-03 12:24:00] discover: 10 pass fit filters
+[2026-12-03 12:24:00] queue: 2 jobs (dry_run=False)
+[2026-12-03 12:24:02] FAILED       tenderly | General Engineering Application | TypeError: 'str' object is not callable
+[2026-12-03 12:24:41] FAILED       trezor | General Application | TypeError: 'str' object is not callable
+[2026-12-03 12:25:14] done
+[2026-12-03 12:25:38] discover: 1129 open postings across 77 boards
+[2026-12-03 12:25:38] discover: 10 pass fit filters
+[2026-12-03 12:25:38] queue: 10 jobs (dry_run=False)
+[2026-12-03 12:25:55] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Linkedin profile || Desired Salary || Please select the area that is most relevant to your experience/expertise
+[2026-12-03 12:27:17] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Location (City)* (fill error: Locator.clic
+[2026-12-03 12:27:47] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 12:31:57] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo)
+[2026-12-03 12:32:37] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 12:34:19] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * || Will you now or in the future require sponsorship for employment vi
+[2026-12-03 12:35:13] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: Which team would you like to be part of? || Years of professional experience || Are you interested in working from our NYC HQ, US
+[2026-12-03 12:36:26] FAILED       tenderly | General Engineering Application | No confirmation after submit. 
+[2026-12-03 12:37:06] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 12:38:25] FAILED       trezor | General Application | No confirmation after submit. 
+[2026-12-03 12:38:51] done
