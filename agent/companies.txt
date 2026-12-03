@@ -78,3 +78,18 @@ lever:superstate
 lever:centrifuge
 lever:gauntlet
 lever:binance
+# added 2026-12-03 (content-verified crypto boards)
+ashby:allium
+ashby:blockworks
+ashby:inco
+ashby:lightspark
+ashby:stellar
+ashby:river
+ashby:swan
+gh:figure
+gh:okx
+gh:bybit
+gh:strike
+gh:casa
+lever:crypto
+lever:jito

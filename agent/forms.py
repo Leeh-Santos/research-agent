@@ -50,10 +50,14 @@ COLLECT_JS = "() => {" + JS_HELPERS + r"""
     if (["hidden", "submit", "button", "image", "reset"].includes(type)) continue;
     if ((e.name || "").startsWith("g-recaptcha") || (e.name || "").startsWith("h-captcha") || /iti-\d+__search/.test(e.id || "")) continue;
     if (type !== "file" && !vis(e) && !["radio", "checkbox"].includes(type)) continue;
+    if (e.getAttribute("aria-hidden") === "true" || /requiredInput/.test(e.className || "")) continue;
     const isOpt = (type === "radio" || type === "checkbox");
     let label, optLabel = "", group = "";
     if (isOpt) {
-      optLabel = clean((e.closest("label") || document.querySelector(`label[for="${CSS.escape(e.id || "_")}"]`) || {}).innerText || e.value);
+      optLabel = clean((e.closest("label") || document.querySelector(`label[for="${CSS.escape(e.id || "_")}"]`) || {}).innerText || "");
+      if (!optLabel) { const oc = e.closest("[class*=option]"); if (oc) optLabel = clean(oc.innerText); }
+      if (!optLabel && e.name && !/^[0-9a-f-]{20,}$/.test(e.name) && !/[\[\]]/.test(e.name)) optLabel = e.name;
+      if (!optLabel) optLabel = clean(e.value);
       const holder = e.closest("fieldset") || e.closest("label") || e;
       group = titleFor(holder);
       label = group;
@@ -93,7 +97,7 @@ VERIFY_JS = "() => {" + JS_HELPERS + r"""
     if ((e.name || "").startsWith("g-recaptcha") || (e.name || "").startsWith("h-captcha")) continue;
     if (type === "radio" || type === "checkbox") {
       const holder = e.closest("fieldset") || e.closest("label") || e;
-      const t = titleFor(holder); const key = e.name + "|" + t;
+      const t = titleFor(holder); const key = (type === "checkbox" ? "cb" : e.name) + "|" + t;
       radios[key] = radios[key] || { t, req: false, any: false, n: 0 };
       radios[key].req = radios[key].req || e.required || starred(t) || reqTitle(holder); radios[key].any = radios[key].any || e.checked; radios[key].n++;
       continue;
@@ -125,7 +129,21 @@ class Answerer:
         P = profile
         g = lambda k: (P.get(k) or "").strip()
         # (regex on label, answer) — order matters; first match wins.
+        # Specific questions first (may be long sentences) ...
         self.rules = [
+            (r"notice period|start date|when can you start|availability to start|earliest", g("notice_period")),
+            (r"salary|compensation expect|pay expect|desired (pay|comp)|rate expect|hourly rate", g("salary_expectation")),
+            (r"authori[sz]ed to work.*(united states|u\.s\.|\bus\b|usa)|work.*(united states|\bus\b).*authori", g("us_work_authorized")),
+            (r"authori[sz]ed to work|right to work|work permit|eligible to work|legally (able|permitted)", g("eu_work_authorized")),
+            (r"sponsor", g("needs_sponsorship")),
+            (r"consult(ing|ant)? contract|contractor (agreement|basis)|b2b|freelance", g("open_to_contractor")),
+            (r"tax resident|tax residen", g("tax_residency")),
+            (r"relocat", g("open_to_relocation")),
+            (r"on-?site|hybrid|in (the )?office|commut", g("willing_onsite_hybrid")),
+            (r"your current location|where (are )?you (will )?(be )?(currently )?(based|located|living|working from)", g("location")),
+        ]
+        # ... then short identity fields, only for short labels (<= 8 words) so helper text can't trigger them
+        self.short_rules = [
             (r"preferred (first )?name", g("first_name")),
             (r"first name|given name", g("first_name")),
             (r"last name|surname|family name", g("last_name")),
@@ -137,24 +155,19 @@ class Answerer:
             (r"github", g("github")),
             (r"twitter|\bx\.com\b|x handle|x/twitter", g("twitter")),
             (r"portfolio|website|personal (site|web)|other (link|url)|^urls", g("website") or g("github")),
-            (r"current (company|employer)|^org$|organi[sz]ation", g("current_company")),
-            (r"current (title|role|position)", g("current_title")),
-            (r"authori[sz]ed to work.*(united states|u\.s\.|\bus\b|usa)|work.*(united states|\bus\b).*authori", g("us_work_authorized")),
-            (r"authori[sz]ed to work|right to work|work permit|eligible to work|legally (able|permitted)", g("eu_work_authorized")),
-            (r"sponsor", g("needs_sponsorship")),
-            (r"salary|compensation expect|pay expect|desired (pay|comp)|rate expect", g("salary_expectation")),
-            (r"notice period|start date|when can you start|availability to start|earliest", g("notice_period")),
-            (r"relocat", g("open_to_relocation")),
-            (r"on-?site|hybrid|in (the )?office|commut", g("willing_onsite_hybrid")),
+            (r"^(current|present) (company|employer)|^company$|^org$|^organi[sz]ation", g("current_company")),
+            (r"^(current|present) (title|role|position)", g("current_title")),
             (r"country of residence|^country|which country", g("country")),
             (r"\bcity\b", g("city")),
-            (r"location|where are you (based|located)|current(ly)? (located|based)|reside", g("location")),
+            (r"^location|^where are you (based|located)|^current location", g("location")),
         ]
         for a in profile.get("answers") or []:
             self.rules.append((a["match"], str(a.get("answer") or "").strip()))
         facts = profile.get("facts") or {}
         self.rules += [
             (r"web3 experience|blockchain experience|crypto experience|experience (with|in) (web3|crypto|blockchain|smart contract|solidity|defi)", facts.get("web3_experience")),
+            (r"knowledge of (smart contract|blockchain|web3|solidity|security)|describe your (experience|knowledge)", facts.get("web3_experience")),
+            (r"identify with (our|the) mission|our mission|why (us|this company)", self.cover),
             (r"main skills|key skills|your skills|technical skills|strongest skills|tech stack", facts.get("skills")),
             (r"what would you (like to )?work on|what .*(want|like) to (work|build)|which (team|area)|role .*interested in", facts.get("work_on")),
             (r"proud|accomplish|achievement|something you('ve| have) built|project you", facts.get("proud_project")),
@@ -172,7 +185,8 @@ class Answerer:
         head = re.split(r"[*✱?]|\.\s", L, maxsplit=1)[0] or L  # the question's own wording, not helper text
         if not required and len(head) > 70 and not re.search(r"why|cover letter|additional|anything else|tell us", head):
             return None  # long optional question we don't clearly understand: leave blank
-        for rx, ans in self.rules:
+        rules = self.rules + (self.short_rules if len(head.split()) <= 8 else [])
+        for rx, ans in rules:
             if re.search(rx, head):
                 if not required and not ans:
                     return None
@@ -180,8 +194,26 @@ class Answerer:
         return None
 
 
+def _in_range(opt, n):
+    o = opt.lower()
+    m = re.search(r"(\d+)\s*(?:-|to|–)\s*(\d+)", o)
+    if m:
+        return int(m.group(1)) <= n < int(m.group(2)) or (n == int(m.group(2)) and "less" not in o)
+    m = re.search(r"(\d+)\s*\+|more than (\d+)|over (\d+)", o)
+    if m:
+        return n >= int(next(g for g in m.groups() if g))
+    m = re.search(r"less than (\d+)|under (\d+)", o)
+    if m:
+        return n < int(next(g for g in m.groups() if g))
+    return False
+
+
 def best_option(options, answer):
-    a = answer.lower()
+    a = answer.lower().strip()
+    if re.fullmatch(r"\d+", a):
+        for o in options:
+            if _in_range(o, int(a)):
+                return o
     for o in options:
         if o.lower() == a:
             return o
@@ -264,7 +296,8 @@ def fill_and_submit(page, job, profile, resume_pdf, cover_text, submit=True, log
     groups = {}
     for f in fields:
         if f["type"] in ("radio", "checkbox"):
-            groups.setdefault((f["name"], f["group"]), []).append(f)
+            gk = ("cb", f["group"]) if (f["type"] == "checkbox" and f["group"]) else (f["name"], f["group"])
+            groups.setdefault(gk, []).append(f)
     for key, opts in groups.items():
         label = opts[0]["group"] or opts[0]["label"]
         req = any(o["required"] for o in opts)
@@ -281,10 +314,17 @@ def fill_and_submit(page, job, profile, resume_pdf, cover_text, submit=True, log
         a = ans.answer(label, req)
         choice = best_option([o["optLabel"] for o in opts], a) if a else None
         if not choice and a and re.search(r"hear|find|learn", label, re.I):
-            choice = best_option([o["optLabel"] for o in opts], "Job Board") or best_option([o["optLabel"] for o in opts], "Other")
+            ol = [o["optLabel"] for o in opts]
+            choice = best_option(ol, "Careers") or best_option(ol, "Company website") or best_option(ol, "Website") or best_option(ol, "Other")
         if choice:
             o = next(o for o in opts if o["optLabel"] == choice)
-            page.locator(f'[data-ja="{o["i"]}"]').check(force=True)
+            el = page.locator(f'[data-ja="{o["i"]}"]')
+            try:
+                el.check(force=True, timeout=4000)
+            except Exception:
+                el.evaluate("e => (e.closest('[class*=option]') || e.parentElement).click()")
+            if not el.is_checked():
+                el.evaluate("e => (e.closest('[class*=option]') || e.parentElement).click()")
             filled.append(f"{label[:50]} -> {choice}")
         elif req:
             unresolved.append(label)
@@ -323,21 +363,50 @@ def fill_and_submit(page, job, profile, resume_pdf, cover_text, submit=True, log
                 loc.select_option(label=choice)
             elif f["combobox"]:
                 seen_labels.add(label)
-                loc.click()
-                loc.fill(a if len(a) < 60 else a[:60])
-                time.sleep(1.2)
-                optn = page.locator("[role=option]")
-                texts = [t.strip() for t in optn.all_inner_texts()]
-                choice = best_option(texts, a)
+                alts = [a]
+                if re.search(r"hear|find out|learn about|source", label, re.I):
+                    alts += ["Careers", "Company website", "Company careers", "Website", "Other"]
+                if re.search(r"country", label, re.I):
+                    alts = [profile.get("country") or a]
+                choice = None
+
+                def visible_options():
+                    lb = loc.get_attribute("aria-controls") or loc.get_attribute("aria-owns")
+                    o = page.locator(f'[id="{lb}"] [role=option]') if lb else page.locator("[role=listbox] [role=option]")
+                    if not o.count():
+                        o = page.locator("[class*=menu] [role=option], [class*=select__option]")
+                    return o, [t.strip() for t in o.all_inner_texts()]
+
+                # 1) open the list without typing and pick from the full set of options
+                try:
+                    loc.click(timeout=3000)
+                except Exception:
+                    loc.focus()
+                page.keyboard.press("ArrowDown")
+                time.sleep(1)
+                optn, texts = visible_options()
+                for term in alts:
+                    choice = best_option(texts, term)
+                    if choice:
+                        break
+                # 2) otherwise type each search term and look again
+                if not choice:
+                    for term in alts:
+                        loc.fill("", force=True)
+                        loc.press_sequentially(term[:40], delay=30)
+                        time.sleep(1.2)
+                        optn, texts = visible_options()
+                        choice = best_option(texts, term) or best_option(texts, a)
+                        if choice:
+                            break
                 if choice:
                     optn.nth(texts.index(choice)).click()
                     page.keyboard.press("Escape")
-                elif texts and f["required"]:
+                if not choice:
                     page.keyboard.press("Escape")
-                    unresolved.append(f"{label} (options: {', '.join(texts[:6])})")
+                    if f["required"]:
+                        unresolved.append(f"{label} (no dropdown option for '{a}')")
                     continue
-                else:
-                    page.keyboard.press("Enter")
             else:
                 if f["value"] and f["value"].strip():
                     continue  # already autofilled

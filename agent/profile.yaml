@@ -13,18 +13,20 @@ country: Portugal
 location: Lisbon, Portugal
 github: https://github.com/Leeh-Santos
 website: https://brabomarkets.com
-linkedin: ""            # TODO: add your LinkedIn URL
+linkedin: "https://www.linkedin.com/in/leandro-rodrigues-santos-ba864a1a8/"            # TODO: add your LinkedIn URL
 current_company: Brabo Ecosystem (Founder) / Foundever
 current_title: Smart Contract Developer
 
 # ---- Facts only YOU can confirm. Leave "" and the agent skips forms that require them. ----
-eu_work_authorized: ""        # "Yes" / "No"   (allowed to work in Portugal/EU without sponsorship?)
-us_work_authorized: ""        # "Yes" / "No"
-needs_sponsorship: ""         # "Yes" / "No"   (will you need visa sponsorship?)
-salary_expectation: ""        # e.g. "EUR 40,000 - 50,000 per year (negotiable)"
-notice_period: ""             # e.g. "2 weeks" / "Immediately"
-open_to_relocation: ""        # "Yes" / "No"
-willing_onsite_hybrid: ""     # "Yes" / "No"
+eu_work_authorized: "Yes"        # "Yes" / "No"   (allowed to work in Portugal/EU without sponsorship?)
+us_work_authorized: "No"        # "Yes" / "No"
+needs_sponsorship: "No"         # "Yes" / "No"   (will you need visa sponsorship?)
+salary_expectation: "EUR 40,000 - 50,000 per year (negotiable)"        
+notice_period: "Immediately"             # e.g. "2 weeks" / "Immediately"
+open_to_relocation: "Yes"        # "Yes" / "No"
+willing_onsite_hybrid: "Yes"     # "Yes" / "No"
+open_to_contractor: ""           # "Yes" / "No"  open to a B2B / consulting contract instead of employment?
+tax_residency: ""                # e.g. "Portugal"
 
 # ---- Extra regex -> answer rules (checked top to bottom, case-insensitive, against the question label) ----
 answers:
@@ -34,10 +36,16 @@ answers:
     answer: "Myself"
   - match: "located in .*(\\beu\\b|europe|eu/uk)|based in (the )?(eu|europe)|reside in (the )?(eu|europe)"
     answer: "Yes"
+  - match: "(work|working) from .*(hq|remote)|nyc hq|global remote|remote or (in|on)"
+    answer: "Global Remote"
+  - match: "area .*(relevant|expertise)|area of (expertise|focus)|which (team|department)"
+    answer: "Engineering"
   - match: "time ?zone"
     answer: "CET / WET (Lisbon, UTC+0/+1)"
   - match: "years of (professional )?experience.*(solidity|smart contract|web3|blockchain)"
     answer: "2"
+  - match: "years of (professional|work|relevant)? ?experience|how many years"
+    answer: "8"        # Aug 2018 - present (Foundever) incl. 2 yrs web3; edit if you prefer to count only web3
   - match: "english.*(level|proficien|fluent)|fluent in english|speak english"
     answer: "Yes"
   - match: "pronoun"

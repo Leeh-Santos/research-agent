@@ -116,3 +116,67 @@ waiting fo)
 [2026-12-03 12:37:06] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
 [2026-12-03 12:38:25] FAILED       trezor | General Application | No confirmation after submit. 
 [2026-12-03 12:38:51] done
+[2026-12-03 12:52:35] discover: 1882 open postings across 91 boards
+[2026-12-03 12:52:35] discover: 12 pass fit filters
+[2026-12-03 12:52:35] queue: 10 jobs (dry_run=False)
+[2026-12-03 12:52:56] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: How did you hear about this opportunity?
+[2026-12-03 12:54:34] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Location (City)* (fill error: Locator.clic
+[2026-12-03 12:55:08] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 12:56:30] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || Country* || Security code
+[2026-12-03 12:57:15] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 12:59:22] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting
+[2026-12-03 13:00:20] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: Which team would you like to be part of? || Years of professional experience || Are you interested in working from our NYC HQ, US
+[2026-12-03 13:01:55] NEEDS_MANUAL Bybit | Animator Intern | Unanswered required questions: Country* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || School* || Degree* || Start date month* (o
+[2026-12-03 13:02:37] NEEDS_MANUAL Strike | Open Application | Unanswered required questions: How did you find out about our Open Application?* (options: Afghanistan+93, Åland Islands+358, Albania+355, Algeria+213, American
+[2026-12-03 13:03:30] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 13:04:01] done
+[2026-12-03 13:05:13] discover: 1882 open postings across 91 boards
+[2026-12-03 13:05:13] discover: 12 pass fit filters
+[2026-12-03 13:05:13] queue: 6 jobs (dry_run=True)
+[2026-12-03 13:05:34] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: Please select the area that is most relevant to your experience/expertise (no dropdown option for 'Smart Contract') || We’d love 
+[2026-12-03 13:05:44] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 13:05:53] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 13:07:25] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting
+[2026-12-03 13:07:42] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: Which team would you like to be part of? || Years of professional experience || Do you have experience in crypto or Web3? || As p
+[2026-12-03 13:08:16] NEEDS_MANUAL Strike | Open Application | Unanswered required questions: How did you find out about our Open Application?* (fill error: Locator.click: Timeout 4000ms exceeded.
+Call log:
+waiting fo) || H
+[2026-12-03 13:08:18] done
+[2026-12-03 13:09:43] discover: 1882 open postings across 91 boards
+[2026-12-03 13:09:43] discover: 12 pass fit filters
+[2026-12-03 13:09:43] queue: 5 jobs (dry_run=True)
+[2026-12-03 13:10:05] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: We’d love to know which external job board you heard about us from.
+[2026-12-03 13:10:33] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: What's the most interesting smart contract vulnerability you've discovered or encountered in your work?* || How do you use AI in 
+[2026-12-03 13:11:03] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Country*
+[2026-12-03 13:11:57] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * || Will you now or in the future require sponsorship for employment vi
+[2026-12-03 13:12:16] NEEDS_MANUAL Strike | Open Application | Unanswered required questions: How did you find out about our Open Application?*
+[2026-12-03 13:12:18] done
+[2026-12-03 13:12:35] discover: 1882 open postings across 91 boards
+[2026-12-03 13:12:36] discover: 12 pass fit filters
+[2026-12-03 13:12:36] queue: 1 jobs (dry_run=True)
+[2026-12-03 13:12:57] DRY_RUN      nethermind | General Application- Remote, Worldwide | Filled 15 fields; ready to submit
+[2026-12-03 13:12:59] done
+[2026-12-03 13:13:54] discover: 1882 open postings across 91 boards
+[2026-12-03 13:13:54] discover: 12 pass fit filters
+[2026-12-03 13:13:54] queue: 10 jobs (dry_run=False)
+[2026-12-03 13:14:15] NEEDS_MANUAL nethermind | General Application- Remote, Worldwide | Unanswered required questions: If you're a digital nomad, please indicate where you'd be a tax resident || Are you open to being hired on an external consulting
+[2026-12-03 13:15:25] NEEDS_MANUAL OpenZeppelin | Blockchain Security Researcher  | Unanswered required questions: Audit Portfolio Link (N/A if you don't have one)* || What's the most interesting smart contract vulnerability you've discovered o
+[2026-12-03 13:15:56] NEEDS_MANUAL injective | Security Chain Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=76a5a4dc-b3e5-42ed-94b3-55acc478cc5c#open-roles
+[2026-12-03 13:16:48] NEEDS_MANUAL Aptos | Information Security Engineer, Product   | Unanswered required questions: Country*
+[2026-12-03 13:17:28] NEEDS_MANUAL injective | DeFi Protocol Engineer (Injective Labs) | Employer asks to apply via external link: https://injectivelabs.org/careers/?ashby_jid=87bdf474-fa64-48d8-8e81-b24290f8de24#open-roles
+[2026-12-03 13:18:53] NEEDS_MANUAL Securitize | Junior Security & IT Engineer | Unanswered required questions: Are you legally authorized to work in the United States? * || Will you now or in the future require sponsorship for employment vi
+[2026-12-03 13:19:38] NEEDS_MANUAL injective | General Opening — Create Your Own Role! | Unanswered required questions: Which team would you like to be part of? || Do you have experience in crypto or Web3? || As part of our security verification pro
+[2026-12-03 13:21:05] NEEDS_MANUAL Bybit | Animator Intern | Unanswered required questions: School* || Degree* || Start date month* (no dropdown option for 'Immediately') || Start date year* (fill error: Locator.fill: Err
+[2026-12-03 13:21:51] NEEDS_MANUAL Strike | Open Application | Unanswered required questions: How did you find out about our Open Application?*
+[2026-12-03 13:22:49] NEEDS_MANUAL helius | Solutions Engineer | Unanswered required questions: What is your X/Twitter handle?
+[2026-12-03 13:23:13] done

@@ -77,7 +77,7 @@ ROLE = re.compile(r"solidity|smart contract|protocol engineer|security (research
                   r"general (engineering )?application|general opening|open application|engineer|junior|graduate|intern|triag", re.I)
 SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|head|director|manager|vp|chief|architect|expert)\b", re.I)
 SENIOR_OK = re.compile(r"blockchain security expert", re.I)  # CertiK's "expert" track titles are open-level
-NON_TECH = re.compile(r"product intern|product (owner|analyst)|sales|account exec|legal|counsel|financ|marketing|recruit|people|compliance|design|business dev|"
+NON_TECH = re.compile(r"animat|video|creative|editor|illustrat|product intern|product (owner|analyst)|sales|account exec|legal|counsel|financ|marketing|recruit|people|compliance|design|business dev|"
                       r"partner|treasury|\btax|talent|controller|analyst(?!.*security)|community|product manager|risk|"
                       r"kyc|aml|trader|quant|data scien|data engineer|database|machine learning|\bml\b|\bai\b|mobile|ios|android|\bjava\b|golang|"
                       r"\brust\b|c\+\+|kotlin|devops|sre|site reliab|hardware|firmware|mechanical|payroll|copywriter|assistant|"

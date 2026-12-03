@@ -2,7 +2,7 @@
 
 Only jobs where the site showed a **submission confirmation** are listed here.
 
-_Total: 1 · last updated 2026-12-03 12:39_
+_Total: 1 · last updated 2026-12-03 13:23_
 
 | Date | Company | Role | Location | CV variant | Link | Files sent |
 |---|---|---|---|---|---|---|

@@ -75,6 +75,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="fill forms but do not submit")
     ap.add_argument("--max", type=int, default=8, help="max application attempts this run")
     ap.add_argument("--headless", action="store_true")
+    ap.add_argument("--retry", action="store_true", help="retry skipped/failed jobs now (e.g. after editing profile.yaml)")
     ap.add_argument("--only", help="regex: only jobs whose company/title matches")
     args = ap.parse_args()
 
@@ -93,7 +94,7 @@ def main():
         if prev["status"] == "needs_manual" and "CAPTCHA" in prev["detail"]:
             return False
         # retry unanswered-question / failed jobs at most once a day (profile may have new answers)
-        return prev["date"] < dt.date.today().isoformat() or args.dry_run
+        return prev["date"] < dt.date.today().isoformat() or args.dry_run or args.retry
 
     queue = [j for j in jobs if eligible(j)][: args.max]
     log(f"queue: {len(queue)} jobs (dry_run={args.dry_run})")
